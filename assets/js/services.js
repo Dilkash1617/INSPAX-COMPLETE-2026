@@ -70,6 +70,15 @@
       if (!groups.has(s.category)) groups.set(s.category, []);
       groups.get(s.category).push(s);
     });
+    const homeSummary = document.querySelector("[data-home-service-summary]");
+    if (homeSummary) {
+      homeSummary.textContent = `Browse ${data.length} services across ${groups.size} specialist categories.`;
+      document.querySelectorAll("[data-home-category-count]").forEach((counter) => {
+        const category = new URL(counter.closest("a").href).searchParams.get("category");
+        const count = groups.get(category)?.length ?? 0;
+        counter.textContent = `${String(count).padStart(2, "0")} services`;
+      });
+    }
     const menu = document.querySelector("[data-service-menu]");
     const search = document.querySelector("[data-menu-search]");
     function drawMenu() {
