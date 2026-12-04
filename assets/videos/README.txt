@@ -1,0 +1,1 @@
+Place your approved MP4 videos and optional .vtt captions here. Add their paths in data/service-videos.json. No sample videos are shipped. Use compressed web-ready H.264/AAC MP4 and captions where available. Do not upload confidential customer footage without permission.

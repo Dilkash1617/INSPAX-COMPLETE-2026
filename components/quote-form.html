@@ -1,0 +1,179 @@
+<dialog aria-labelledby="ix-quote-title" id="ix-quote-dialog">
+  <div class="ix-q-head">
+    <h2 id="ix-quote-title">Tell us about your requirement</h2>
+    <button aria-label="Close enquiry form" data-quote-close="" type="button">
+      ×
+    </button>
+  </div>
+  <p>
+    Share your technical requirement and supporting documents with our team.
+  </p>
+  <form id="ix-quote-form" method="post" enctype="multipart/form-data">
+    <div class="ix-q-grid">
+      <label
+        >Full name *<input
+          autocomplete="name"
+          maxlength="100"
+          name="name"
+          required="" /></label
+      ><label
+        >Company name *<input
+          autocomplete="organization"
+          maxlength="150"
+          name="company"
+          required="" /></label
+      ><label
+        >Business email *<input
+          autocomplete="email"
+          maxlength="254"
+          name="email"
+          required=""
+          type="email" /></label
+      ><label
+        >Phone<input
+          autocomplete="tel"
+          maxlength="30"
+          name="phone"
+          type="tel" /></label
+      ><label
+        >Industry<select name="industry" required="">
+          <option value="">Select your industry</option>
+          <option>Renewable Energy (Solar EPC, Wind Energy)</option>
+          <option>Manufacturing QA/QC</option>
+          <option>Oil &amp; Gas and Petrochemicals</option>
+          <option>Power (Thermal &amp; Renewable)</option>
+          <option>Transmission &amp; Distribution</option>
+          <option>Industrial &amp; Infrastructure Projects</option>
+          <option>Water &amp; Utilities</option>
+          <option>Railways</option>
+          <option>Metro Rail</option>
+          <option>Ropeway Infrastructure</option>
+          <option>Data Centers</option>
+          <option>Ports &amp; Marine</option>
+          <option>Warehousing &amp; Industrial Parks</option>
+          <option>Heavy Fabrication</option>
+          <option>Chemical Plants</option>
+          <option>Semiconductor Plants</option>
+          <option>Aerospace Manufacturing</option>
+          <option>Steel Plants</option>
+          <option>Other</option>
+        </select></label
+      ><!-- SERVICE VALUE: native select is populated by services.js and submits the selected service. -->
+      <label for="ix-service-select">
+        Required service
+        <select id="ix-service-select" name="service" required>
+          <option value="">Select your service</option>
+        </select>
+      </label>
+      <!-- SEARCHABLE PICKER: shared desktop/mobile UI; keep the native select synchronized. -->
+      <div class="ix-mobile-service" hidden>
+        <span id="ix-mobile-service-label">Required service</span>
+        <button
+          type="button"
+          data-service-toggle
+          aria-expanded="false"
+          aria-controls="ix-mobile-service-options"
+          aria-labelledby="ix-mobile-service-label ix-mobile-service-value"
+        >
+          <span id="ix-mobile-service-value">Select your service</span
+          ><span aria-hidden="true">▾</span>
+        </button>
+        <div id="ix-mobile-service-options" hidden>
+          <input
+            type="search"
+            data-service-filter
+            aria-label="Search services"
+            placeholder="Search services"
+            autocomplete="off"
+          />
+          <div data-service-options></div>
+        </div>
+      </div>
+      <label>Project location<input maxlength="150" name="location" /></label
+      ><label class="ix-q-full"
+        >Brief scope / requirements<textarea
+          maxlength="1200"
+          name="scope"
+          placeholder="Describe the component, inspection method, quantity, applicable code, timeline or training requirement."
+          rows="5"
+        ></textarea></label
+      ><label class="ix-q-full"
+        >Upload supporting document (optional)<input
+          accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png"
+          name="document"
+          type="file"
+        /><small
+          >Maximum 5 MB. Only share documents you are authorized to
+          disclose.</small
+        ></label
+      >
+    </div>
+    <p aria-live="polite" data-quote-status="" role="status"></p>
+    <div class="ix-q-actions"><button type="submit">Send Enquiry</button></div>
+    <small>Your enquiry will be sent to our team by email.</small>
+  </form>
+</dialog>
+
+<style>
+  #ix-quote-dialog .ix-mobile-service[hidden],
+  #ix-quote-dialog #ix-mobile-service-options[hidden],
+  #ix-quote-dialog [data-service-options] button[hidden] {
+    display: none !important;
+  }
+  #ix-quote-dialog .ix-mobile-service {
+    min-width: 0;
+    font-weight: 600;
+  }
+  #ix-quote-dialog [data-service-toggle] {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+    width: 100%;
+    margin-top: 5px;
+    background: #fff;
+    color: #172b42;
+    border: 1px solid #aebdce;
+    border-radius: 5px;
+    padding: 10px;
+    font: inherit;
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+  #ix-quote-dialog #ix-mobile-service-options {
+    background: #fff;
+    color: #172b42;
+    padding: 6px;
+    border-radius: 5px;
+    margin-top: 4px;
+  }
+  #ix-quote-dialog [data-service-options] {
+    max-height: min(36vh, 280px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  #ix-quote-dialog [data-service-options] button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    background: #fff;
+    color: #172b42;
+    border-radius: 0;
+    border-bottom: 1px solid #e0e6ed;
+    font: inherit;
+    font-weight: 400;
+    min-height: 44px;
+    padding: 10px;
+    touch-action: manipulation;
+  }
+  #ix-quote-dialog [data-service-options] button[aria-pressed="true"] {
+    background: #e4edf6;
+  }
+  #ix-quote-dialog label.ix-service-native-hidden {
+    display: none !important;
+  }
+</style>
