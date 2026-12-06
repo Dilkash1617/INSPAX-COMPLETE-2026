@@ -135,6 +135,12 @@
       if (groups.has(initial)) select.value = initial;
       input.value = params.get("q") || "";
       let limit = 24;
+      // Treat the ASNT levels as one course series in name sorts. The stable
+      // sort keeps the levels in registry order within the series.
+      const nameSortKey = (service) =>
+        /^asnt-level-(?:i|ii|iii)-ndt-certification-courses$/.test(service.id)
+          ? "ASNT Level I NDT Certification Courses"
+          : service.name;
       function draw(append = false) {
         const terms = normalizeText(input.value).split(/\s+/).filter(Boolean);
         const matches = indexed
@@ -147,7 +153,8 @@
         if (sort?.value === "az" || sort?.value === "za")
           matches.sort(
             (a, b) =>
-              a.name.localeCompare(b.name) * (sort.value === "az" ? 1 : -1),
+              nameSortKey(a).localeCompare(nameSortKey(b)) *
+              (sort.value === "az" ? 1 : -1),
           );
         const start = append ? cards.children.length : 0;
         if (!append) cards.replaceChildren();
@@ -158,7 +165,7 @@
             const img = document.createElement("img");
             /* IMAGE 01: DIRECTORY IMAGE - EDIT image FIELD IN data/services.json */ img.src =
               url(s.image);
-            img.alt = s.name;
+            img.alt = s.imageAlt ?? s.name;
             img.loading = "lazy";
             img.decoding = "async";
             img.width = 960;

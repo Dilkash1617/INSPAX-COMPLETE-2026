@@ -77,7 +77,8 @@
     "category": "Technical Training",
     "url": "TECHNICAL-TRANING-index.html",
     "description": "Sector-specific technical training in mechanical, electrical, welding and industrial safety for oil and gas, renewable energy, pipelines and power generation.",
-    "image": "assets/images/TECHNICAL-TRANING-index-fallback.svg"
+    "image": "assets/images/specialized-technical-training/01-specialized-technical-training.webp.webp",
+    "imageAlt": "An instructor shows trainees a caliper next to a pipe sample and ultrasonic test equipment"
   },
   {
     "id": "TPI,BGAS-service",
@@ -165,15 +166,8 @@
     "category": "Technical Training",
     "url": "asnt-level-i-ndt-certification-courses.html",
     "description": "Foundational method-specific NDT training for personnel working under appropriate supervision. Request a project-specific scope from Inspax.",
-    "image": "assets/images/asnt-level-i-ndt-certification-courses.svg"
-  },
-  {
-    "id": "asnt-level-iii-ndt-certification-courses",
-    "name": "ASNT Level III NDT Certification Courses",
-    "category": "Technical Training",
-    "url": "asnt-level-iii-ndt-certification-courses.html",
-    "description": "Advanced preparation for NDT technical responsibility and method oversight. Request a project-specific scope from Inspax.",
-    "image": "assets/images/asnt-level-iii-ndt-certification-courses.svg"
+    "image": "assets/images/asnt-level-i-ndt-certification-courses/01-asnt-level-i-ndt-certification-courses.webp.webp",
+    "imageAlt": "A trainee places an ultrasonic probe on a pipe while an instructor and another trainee watch"
   },
   {
     "id": "asnt-level-ii-ndt-certification-courses",
@@ -181,7 +175,17 @@
     "category": "Technical Training",
     "url": "asnt-level-ii-ndt-certification-courses.html",
     "description": "Method-specific training in examination setup, interpretation and reporting. Request a project-specific scope from Inspax.",
-    "image": "assets/images/asnt-level-ii-ndt-certification-courses.svg"
+    "image": "assets/images/asnt-level-ii-ndt-certification-courses/01-asnt-level-ii-ndt-certification-courses.webp.webp",
+    "imageAlt": "Trainees examine a pipe weld with an ultrasonic probe and review the signal display"
+  },
+  {
+    "id": "asnt-level-iii-ndt-certification-courses",
+    "name": "ASNT Level III NDT Certification Courses",
+    "category": "Technical Training",
+    "url": "asnt-level-iii-ndt-certification-courses.html",
+    "description": "Advanced preparation for NDT technical responsibility and method oversight. Request a project-specific scope from Inspax.",
+    "image": "assets/images/asnt-level-iii-ndt-certification-courses/01-asnt-level-iii-ndt-certification-courses.webp.webp",
+    "imageAlt": "An instructor points to a metal test block while trainees review advanced NDT methods and scan displays"
   },
   {
     "id": "in-house-asnt-ndt-refresher-training",
@@ -189,7 +193,8 @@
     "category": "Technical Training",
     "url": "in-house-asnt-ndt-refresher-training.html",
     "description": "Targeted revision of NDT knowledge and practical skills for existing personnel. Request a project-specific scope from Inspax.",
-    "image": "assets/images/in-house-asnt-ndt-refresher-training.svg"
+    "image": "assets/images/in-house-asnt-ndt-refresher-training/01-in-house-asnt-ndt-refresher-training.webp.webp",
+    "imageAlt": "An instructor explains the ultrasonic signal display during a refresher exercise on a pipe weld"
   },
   {
     "id": "training-coordinator-on-site",
@@ -197,7 +202,8 @@
     "category": "Technical Training",
     "url": "training-coordinator-on-site.html",
     "description": "Coordination of site training schedules, records and participant logistics. Request a project-specific scope from Inspax.",
-    "image": "assets/images/training-coordinator-on-site.svg"
+    "image": "assets/images/training-coordinator-on-site/01-training-coordinator-on-site.webp.webp",
+    "imageAlt": "Two coordinators record attendance and review training schedules during a site briefing"
   },
   {
     "id": "shock-impact-testing-mechanical-resilience",
@@ -325,7 +331,8 @@
     "category": "Technical Training",
     "url": "occupational-safety-and-regulatory-compliance-training.html",
     "description": "Provide scope-based learning on workplace hazard recognition, risk controls, reporting and regulatory responsibilities. Request a project-specific quotation from Inspax.",
-    "image": "assets/images/occupational-safety-and-regulatory-compliance-training.svg"
+    "image": "assets/images/occupational-safety-and-regulatory-compliance-training/01-occupational-safety-and-regulatory-compliance-training.webp.webp",
+    "imageAlt": "A trainer briefs workers on hazard recognition, risk controls and incident reporting"
   },
   {
     "id": "performance-testing-mechanical-electrical",
@@ -677,7 +684,8 @@
     "category": "Technical Training",
     "url": "ndt-technician-specialist-backup-surge.html",
     "description": "Provides a framework for requesting temporary NDT personnel support matched to project methods and workload.",
-    "image": "assets/images/ndt-technician-specialist-backup-surge.svg"
+    "image": "assets/images/ndt-technician-specialist-backup-surge/01-ndt-technician-specialist-backup-surge.webp.webp",
+    "imageAlt": "A field technician runs an ultrasonic probe along a pipe weld while a colleague records notes"
   },
   {
     "id": "electrical-conductivity-testing",
@@ -1685,7 +1693,8 @@
     "category": "Structural & Asset Integrity",
     "url": "process-electrical-equipment-inspection.html",
     "description": "Electrical heating solutions and intrinsically safe instrumentation interfaces, with scope confirmed against process hazards and equipment documentation. Request a project-specific quotation from INSPAX.",
-    "image": "assets/images/equipment-inspection/process-electrical-equipment-inspection.svg"
+    "image": "assets/images/chemical-and-process-electrical-equipment-inspection/01-chemical-and-process-electrical-equipment-inspection.webp.webp",
+    "imageAlt": "Two workers examine an open electrical enclosure at a process plant, one holding a tablet"
   },
   {
     "id": "hvdc-facts-grid-equipment-inspection",
@@ -1693,6 +1702,7 @@
     "category": "Structural & Asset Integrity",
     "url": "hvdc-facts-grid-equipment-inspection.html",
     "description": "High-voltage direct current and FACTS installations. Request a project-specific inspection quotation from INSPAX.",
-    "image": "assets/images/equipment-inspection/hvdc-facts-grid-equipment-inspection.svg"
+    "image": "assets/images/hvdc-and-grid-compensation-equipment-inspection/01-hvdc-and-grid-compensation-equipment-inspection.webp.webp",
+    "imageAlt": "Two workers take notes beside a converter transformer in an HVDC yard"
   }
 ]
